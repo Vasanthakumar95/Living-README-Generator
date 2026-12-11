@@ -4,17 +4,17 @@
 <!-- VERIFICATION-BADGES -->
 ## 📊 Multi-OS Verification Status
 
-**Last Verified:** December 09, 2026 at 02:12 PM UTC
+**Last Verified:** December 11, 2026 at 05:35 PM UTC
 
 | OS | Total | Success | Failed | Warnings | Success Rate |
 |---|---|---|---|---|---|
-| ✅ macOS (Darwin) | 1 | 1 | 0 | 0 | 100% |
+| ⏭️ macOS | - | - | - | - | - |
 | ✅ Ubuntu (Linux) | 1 | 1 | 0 | 0 | 100% |
 | ✅ Windows | 1 | 1 | 0 | 0 | 100% |
 
 **Overall Statistics:**
-- Total Steps Across All Platforms: 3
-- Total Successful: 3
+- Total Steps Across All Platforms: 2
+- Total Successful: 2
 - Total Failed: 0
 - Total Warnings: 0
 - Combined Success Rate: 100%
