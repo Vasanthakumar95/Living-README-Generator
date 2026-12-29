@@ -1,23 +1,30 @@
 {
-  "timestamp": "2026-12-28T09:18:36.701223",
+  "timestamp": "2026-12-29T09:03:47.779286",
   "results_by_os": {
     "Windows": {
       "total": 1,
       "success": 1,
       "failed": 0,
       "warnings": 0,
-      "timestamp": "2026-12-28T09:18:36.701223"
+      "timestamp": "2026-12-29T09:03:47.779286"
     },
     "Linux": {
       "total": 1,
       "success": 1,
       "failed": 0,
       "warnings": 0,
-      "timestamp": "2026-12-28T09:18:29.166635"
+      "timestamp": "2026-12-29T09:03:40.095524"
+    },
+    "Darwin": {
+      "total": 1,
+      "success": 1,
+      "failed": 0,
+      "warnings": 0,
+      "timestamp": "2026-12-29T09:03:38.108336"
     }
   },
-  "total_steps": 2,
-  "total_success": 2,
+  "total_steps": 3,
+  "total_success": 3,
   "total_failed": 0,
   "total_warnings": 0
 }
